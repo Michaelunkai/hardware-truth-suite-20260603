@@ -1,5 +1,7 @@
 # Hardware Truth Suite
 
+GitHub: https://github.com/Michaelunkai/hardware-truth-suite-20260603
+
 Hardware Truth Suite is a local Windows PowerShell diagnostic project that packages the completed Telegram mission into a reusable `F:\study` repository. It collects software-visible evidence about PC hardware health, shows live progress while it runs, and writes a human-readable list of anything that needs fixing or improving.
 
 ## What it does
